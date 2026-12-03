@@ -12,6 +12,10 @@
 ## 特别鸣谢
 
 * 本网站的 _workflow_ 设置和一些 _material for mkdocs_ 的feature借鉴于`Stalo`大佬的[GitHub仓库](https://github.com/stalomeow/note)。
+## 街机角
+
+[半勺夜班 · 冰淇淋店员模拟](games/soft-serve/index.html)　接单、挤花，赶在老板巡店前擦掉落地的奶油。
+
 ## Building...
 
 **正在建设当中..**

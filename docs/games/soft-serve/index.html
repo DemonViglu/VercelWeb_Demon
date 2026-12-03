@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>半勺夜班 · DemonWeb</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(90deg,#162f35 0 36px,#19343a 36px 72px);color:#302b3b;font:16px system-ui,sans-serif}main{max-width:880px;margin:2vh auto;padding:clamp(12px,3vw,32px);background:#ffeac6;border:4px solid #352b39;border-radius:22px;box-shadow:7px 8px #101e26}header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font-size:clamp(32px,6vw,62px);letter-spacing:-.06em;margin:0;color:#b43d4c;text-shadow:2px 2px #fff8dd}small{font: bold 13px monospace;letter-spacing:.12em}button{font:inherit;font-weight:750;border:2px solid #352b39;background:#fff4d9;border-radius:9px;padding:9px 12px;color:inherit;box-shadow:0 3px #352b39;cursor:pointer;touch-action:none}button:active{transform:translateY(2px)}button[aria-pressed=true]{background:#ffc2c5}canvas{display:block;width:100%;background:#9bc5b6;touch-action:none;border:3px solid #352b39;border-radius:12px}.ticket{background:#fff7df;border-block:2px dashed #b49c86;padding:10px;margin:14px 0 8px}.tools{margin:10px 0;justify-content:flex-start}.hot{background:#ae394b;color:white}#notice{font-weight:700;min-height:1.6em;margin:8px 0}footer{font-size:14px}a{color:inherit}dialog{max-width:min(420px,90vw);border:3px solid #352b39;border-radius:15px;background:#fff0d4;color:inherit;padding:24px;box-shadow:5px 6px #352b39}dialog::backdrop{background:#142530aa}dialog p{line-height:1.7;white-space:pre-line}h2{margin:0}button:disabled{opacity:.55}@media(max-width:520px){main{margin:0 auto;padding:10px}.tools{gap:6px}button{padding:8px}footer{font-size:13px}}
+</style>
+<main><header><div><small>SOFT SERVE / NIGHT SHIFT</small><h1>半勺夜班</h1></div><strong id="clock"></strong></header>
+<div class="ticket row"><b id="order"></b><span id="weight"></span></div>
+<canvas width="720" height="380" aria-label="冰淇淋工作台，左右移动甜筒接住奶油"></canvas>
+<p id="notice" role="status"></p>
+<div class="row tools" id="flavors" aria-label="口味"></div><div class="row tools"><button id="pour" class="hot">按住出料</button><button id="serve">递给客人 ↗</button><button id="clean">擦地板</button><button id="pause">暂停</button></div>
+<footer><span>拖动工作台移动甜筒 · 键盘 ← → 移动，空格出料，回车交单</span><a href="../../index.html">回 DemonWeb</a></footer></main>
+<dialog><h2></h2><p></p><button id="start" class="hot"></button></dialog>
+<script src="game.js"></script></html>
