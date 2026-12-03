@@ -8,6 +8,9 @@ copyright: >
   Copyright &copy; 2024 DemonViglu. All rights reserved.<br>
   Contents are licensed under the <u><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC-BY-NC-SA 4.0</a></u> license, except when otherwise noted.
 use_directory_urls: false
+exclude_docs: |
+  /Record/GenshinRestore/**
+  /Record/GenshinRestore.zip
 
 theme:
   name: material

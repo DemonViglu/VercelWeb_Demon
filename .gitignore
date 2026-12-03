@@ -7,9 +7,15 @@ __pycache__/
 .bat
 *.bat
 /docs/school/
+/docs/Record/GenshinRestore/
+/docs/Record/GenshinRestore.zip
 .venv/
 
 # sync_server local runtime data/secrets
 /sync_server/data/
 /sync_server/invite_codes.txt
 /sync_server/.env
+
+/tools/production-chain-after-mesh14336-20261017/
+/tools/restoration-navigation.json
+/tools/restoration_navigation.py
